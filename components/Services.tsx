@@ -7,7 +7,7 @@ const services = [
   { day: "Sunday", name: "First Service", time: "6:30 AM" },
   { day: "Sunday", name: "Second Service", time: "9:00 AM" },
   { day: "Sunday", name: "English Service", time: "4:00 PM" },
-  { day: "Sunday", name: "Evening Bible Study", time: "6:00 PM" },
+  { day: "Sunday", name: "Evening Bible Study", time: "6:30 PM" },
 ];
 
 const address =
