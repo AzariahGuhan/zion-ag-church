@@ -19,10 +19,10 @@ const embedSrc = LIVE_VIDEO_ID
   : `https://www.youtube.com/embed/live_stream?channel=${CHANNEL_ID}&rel=0`;
 
 const times = [
-  { day: "Sunday", name: "First Service", time: "6:00 AM" },
+  { day: "Sunday", name: "First Service", time: "6:30 AM" },
   { day: "Sunday", name: "Second Service", time: "9:00 AM" },
+  { day: "Sunday", name: "English Service", time: "4:00 PM" },
   { day: "Sunday", name: "Evening Bible Study", time: "6:00 PM" },
-  { day: "Friday", name: "Fasting Service", time: "10:00 AM" },
 ];
 
 export default function LivePage() {
