@@ -53,7 +53,7 @@ export default function Contact() {
         </div>
 
         <p className="mt-16 border-t border-white/10 pt-8 text-sm text-white/50">
-                    © 2026 Zion AG Church, Kamarajapuram. All rights reserved.
+                    © Zion AG Church, Kamarajapuram. All rights reserved.
         </p>
       </div>
     </section>

@@ -3,7 +3,7 @@ export const viewport: Viewport = {
   viewportFit: "cover",
   themeColor: "#000000",
 };
-import { Bebas_Neue, Montserrat } from "next/font/google";
+import { Outfit, Montserrat } from "next/font/google";
 import SmoothScroll from "@/components/SmoothScroll";
 import ScrollProgress from "@/components/ScrollProgress";
 import SwipeBack from "@/components/SwipeBack";
@@ -14,10 +14,9 @@ const montserrat = Montserrat({
   subsets: ["latin"],
 });
 
-const bebas = Bebas_Neue({
-  variable: "--font-bebas",
+const outfit = Outfit({
+  variable: "--font-outfit",
   subsets: ["latin"],
-  weight: "400",
 });
 
 export const metadata: Metadata = {
@@ -32,7 +31,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${montserrat.variable} ${bebas.variable}`}>
+    <html lang="en" className={`${montserrat.variable} ${outfit.variable}`}>
       <body className="antialiased">
         <SmoothScroll />
         <ScrollProgress />

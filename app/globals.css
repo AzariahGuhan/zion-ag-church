@@ -2,7 +2,7 @@
 
 @theme inline {
   --font-sans: var(--font-montserrat);
-  --font-display: var(--font-bebas);
+  --font-display: var(--font-outfit);
 }
 
 /* Smooth scroll (Lenis) */
@@ -33,34 +33,41 @@ section.bg-neutral-950 {
   background-color: transparent;
 }
 
-/* Bebas Neue headings, always capitals. Bebas has one weight,
-   so we stop the browser from faking extra bold. */
+/* Modern headings in Outfit */
 h1,
 h2,
 h3 {
-  font-family: var(--font-bebas), Impact, sans-serif;
-  font-weight: 400;
-  font-synthesis: none;
-  text-transform: uppercase;
+  font-family: var(--font-outfit), system-ui, sans-serif;
+  font-weight: 700;
+  text-wrap: balance;
 }
 h1,
 h2 {
-  letter-spacing: 0.01em;
-  line-height: 0.95;
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
 }
 h2 {
-  font-size: clamp(3.2rem, 8vw, 6rem);
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
 }
-h3 {
-  letter-spacing: 0.03em;
+.font-display {
+  font-weight: 700;
 }
 
-/* The accent word: <span className="accent">word</span>
-   Bebas has no italic, so the accent is shown in grey. */
+/* The accent word, in a soft green gradient */
 .accent {
-  font-family: inherit;
   font-style: normal;
-  color: rgb(255 255 255 / 0.5);
+  background: linear-gradient(90deg, #d1fae5, #34d399);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Clear outline for keyboard users */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #6ee7b7;
+  outline-offset: 3px;
 }
 
 ::selection {
